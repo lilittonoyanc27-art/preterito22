@@ -1,0 +1,8 @@
+{
+  "name": "Dominio del Pasado - Español",
+  "description": "Aprende los tiempos pasados del español: Indefinido, Imperfecto, Perfecto y Pluscuamperfecto con explicaciones y juegos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
